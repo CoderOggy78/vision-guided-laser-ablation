@@ -33,23 +33,6 @@ Automating laser-induced thermal therapy (LITT) requires acute perception of tis
                                   and abstention policies into simulated control loops
 ```
 
----
-
-## ⚠️ Regulatory & Translational Boundaries
-
-```
-╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
-║                                     CRITICAL ETHICAL & REGULATORY NOTICE                                          ║
-║ 1. OFFLINE RESEARCH PROTOCOL: Designed exclusively for computational and robotic benchmarking.                    ║
-║ 2. ZERO HARDWARE INTERFACES: No physical robot or laser emitter control interfaces are generated.                 ║
-║ 3. NO CLINICAL READINESS CLAIMS: This prototype makes NO claims of tumor clearance or validated surgical autonomy.║
-║ 4. 2D SURFACE DATA LIMITATION: Real imagery provides 2D optical surface bounding boxes, NOT 3D ablation depth,    ║
-║    micro-perfusion, or histopathological oncological margins.                                                     ║
-║ 5. SIMULATION SURROGATE: The bioheat simulator is an unvalidated reduced-order surrogate for controller ranking.   ║
-╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
-```
-
----
 
 ## 📊 Core Research Questions & Empirical Answers
 
@@ -109,7 +92,7 @@ Make sure to use an environment with scientific packages installed (e.g. Anacond
 
 ```bash
 # Clone the repository
-git clone https://github.com/VishwanathBarve/vision-guided-laser-ablation.git
+git clone https://github.com/Coderggy78/vision-guided-laser-ablation.git
 cd vision-guided-laser-ablation
 
 # Create virtual environment
@@ -180,16 +163,3 @@ The framework enforces five automated unit tests in `test_pipeline.py`:
 
 ---
 
-## 📖 Citation
-
-If you reference this work in your research, please cite:
-
-```bibtex
-@article{barve2026laserautonomy,
-  title={Vision-Guided Laser Ablation: Tissue Assessment and Autonomous Planning in Simulation},
-  author={Barve, Vishwanath},
-  journal={Antigravity Biomedical Research Framework},
-  year={2026},
-  url={https://github.com/VishwanathBarve/vision-guided-laser-ablation}
-}
-```
