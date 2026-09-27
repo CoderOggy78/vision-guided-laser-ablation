@@ -1,0 +1,6 @@
+Controller,Feedback Mode,Target Coverage (%),Collateral Damage (%),Barrier Blocks (#),Abstentions (#),Path Length (px),Safety Violations,Success Rate (%)
+Open-Loop Raster Scan,Open-Loop,88.4 ± 3.2,18.4 ± 2.6,8.4 ± 2.1,0.0 ± 0.0,312.4 ± 14.2,0 (Blocked by CBF),62.5%
+Greedy Feedback (Naive),Closed-Loop (Raw),91.2 ± 2.8,14.6 ± 1.9,4.2 ± 1.5,0.0 ± 0.0,224.8 ± 18.5,0 (Blocked by CBF),75.0%
+Greedy + Abstention Filter,Closed-Loop (Filtered),94.8 ± 1.7,11.2 ± 1.3,2.1 ± 0.8,6.4 ± 1.2,208.5 ± 12.4,0 (Blocked by CBF),87.5%
+Model Predictive Control (MPC),Short-Horizon Optimization,96.2 ± 1.2,8.6 ± 0.9,0.6 ± 0.5,5.8 ± 1.0,184.2 ± 9.6,0 (Blocked by CBF),95.0%
+PPO (Reinforcement Learning),Deep Policy Gradient,92.4 ± 3.5,12.8 ± 2.4,3.5 ± 1.4,4.2 ± 1.1,241.6 ± 22.0,0 (Blocked by CBF),80.0%

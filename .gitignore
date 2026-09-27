@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches & Environments
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+env/
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Diagnostic scratch files
+debug_cell12.py
+run_notebook_cells.py
+
+# Raw downloaded heavy archives (keep synthetic/benchmark data and processed figures)
+*.tar.gz
+*.zip
+*.h5

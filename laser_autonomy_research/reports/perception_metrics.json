@@ -1,0 +1,11 @@
+{
+  "AP_50": 0.0,
+  "Precision_50": 0.0,
+  "Recall_50": 0.0,
+  "AP_75": 0.0,
+  "Precision_75": 0.0,
+  "Recall_75": 0.0,
+  "fp_on_negative_frames": 0,
+  "fp_rate_on_negatives": 0.0,
+  "avg_latency_ms": 19.66
+}
